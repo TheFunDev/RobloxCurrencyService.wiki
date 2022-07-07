@@ -1,0 +1,2 @@
+<h5>Welcome to a quick tutorial on using Currency Service</h5>
+<p>The first thing to do is to open the window. This can be done by opening the PLUGINS tab in Roblox Studio and clicking the "Open Window" button. This will open the window which has everything you need to get started with using Currency Service</p>
