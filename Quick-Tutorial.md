@@ -5,7 +5,7 @@
 <p>The second one is Leaderstats; when this is on, the leaderboard/player list in the top right will show the amount each player has of each currency.<br>
 <span style = "Font-size: 60%">Please Note: If Datastores is turned off or none of the players on the server have save data for a currency leaderstats will not show up until a player gains any amount of that currency</span></p>
 <p>The next one is Auto Save Interval. This is the interval (in seconds) between each auto save of currency data for all the players on a server. The recommended interval is 30 seconds</p>
-<p>The next two elements are buttons to create currency parts and currency labels, to learn more about them check out their documentation<br> <a>Currency Part</a> <br> <a>Currency Label</a></p>
+<p>The next two elements are buttons to create currency parts and currency labels, to learn more about them check out their documentation<br> <a href = "CurrencyPart">Currency Part</a> <br> <a>Currency Label</a></p>
 <p>To use this plugin for scripting simply require the module script that should be in the "CurrencyPlugin" folder in ServerStorage. It has functions and events for scripting using the plugin</p>
 <code><pre>--Use functions like this
 local serverStorage = game:GetService("ServerStorage")
