@@ -1,4 +1,3 @@
-<h2>CurrencyPart</h2>
 <p>A CurrencyPart is a part that when touched will give the player that touched it a certain amount of a specific currency.</p>
 <p>Any part with the correct attributes can be a CurrencyPart. The attributes are
 <l>
