@@ -1,7 +1,6 @@
 <p>A CurrencyPart is a part that when touched will give the player that touched it a certain amount of a specific currency.</p>
 <p>Any part with the correct attributes can be a CurrencyPart. The attributes are
 <l>
-<li>Cooldown: A boolean that should be set to false, it is used internally by the plugin</li>
 <li>CooldownTime: A number that is the time in seconds that the CurrencyPart should be on cooldown before it can give the currency again</li>
 <li>CurrencyName: A string that is the name of the currency that the CurrencyPart gives</li>
 <li>Value: A number that is the amount of the currency that the CurrencyPart should give</li>
